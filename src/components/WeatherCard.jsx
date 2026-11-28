@@ -47,3 +47,4 @@ function WeatherCard({ weather }) {
 }
 
 export default WeatherCard;
+

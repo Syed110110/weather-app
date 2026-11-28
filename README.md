@@ -34,4 +34,4 @@ A simple Weather Information App built with React, Vite, and plain CSS. It lets 
 
 ## Live Demo
 
-- Live Vercel Link: _Add your Vercel deployment URL here_
+- Live Vercel Link: https://cloudly-weather-app.vercel.app

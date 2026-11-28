@@ -22,3 +22,4 @@ function SearchBar({ city, setCity, onSearch, loading }) {
 }
 
 export default SearchBar;
+
